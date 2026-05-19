@@ -1,0 +1,26 @@
+# Git ignore rules for public-safe docs repo
+
+# Local/private data
+.env
+.env.*
+*.secret
+*.secrets
+*.token
+
+# Raw GitHub exports and generated private traces
+github_starred_repos.json
+github_user_lists.json
+star_list_plan.json
+star_list_plan.md
+star_list_write_result.json
+*.log
+.cache/
+.local/
+private/
+exports/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
