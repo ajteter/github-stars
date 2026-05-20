@@ -1,5 +1,7 @@
 # GitHub Stars Research Assistant
 
+[中文版 README](./README.zh-CN.md)
+
 A public-safe, documentation-first guide for deciding which GitHub repositories are worth saving, organizing, or revisiting.
 
 This repository is intentionally **not** a dump of personal stars. It contains reusable judgment rules for a research-assistant-style workflow.
@@ -81,6 +83,32 @@ Use broad categories rather than brittle labels:
 - Miscellaneous useful references
 
 These categories are intentionally flexible. A repo may belong to multiple categories; choose the one that best explains why it is being saved.
+
+## Cross-cutting lists
+
+Some lists should behave as dimensions rather than primary categories. A repository may belong to one primary category and one or more cross-cutting lists.
+
+### Server-deployable
+
+Use **Server-deployable** for repositories that can reasonably be deployed as a long-running server, backend, hosted API, worker, dashboard, or self-hosted service.
+
+Good signals include:
+
+- explicit self-hosting or deployment instructions
+- Docker / Compose / container images
+- Kubernetes / Helm / systemd / VPS-oriented docs
+- server, backend, API, daemon, worker, or dashboard runtime
+- Cloudflare Workers or other serverless deployment paths
+- reverse proxy, storage, database, auth, or monitoring integration
+
+Do **not** add a repo only because it can technically run inside a container. Libraries, pure CLIs, local desktop apps, templates, awesome lists, prompt packs, and documentation-only repos should not be tagged unless the repo itself provides a deployable service.
+
+Examples of appropriate use:
+
+- a self-hosted dashboard that also belongs in Infra / Self-Hosting
+- an AI gateway that also belongs in AI / LLM
+- an API proxy that also belongs in DevTools & CLI or Data / API / Scraping
+- a Cloudflare Worker service that also belongs in Infra / Self-Hosting
 
 ## Privacy note
 

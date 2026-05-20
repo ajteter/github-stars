@@ -102,6 +102,35 @@ Examples:
 - A dashboard for a local AI gateway may belong in **AI / LLM** if model operation is the main value, or **Infra / Self-Hosting** if deployment is the main value.
 - A scraping library for social platforms belongs in **Data / API / Scraping**, even if written as a browser extension.
 
+## Cross-cutting list guidance
+
+Primary categories explain the main reason a repository is being saved. Cross-cutting lists capture independent traits that can apply across categories.
+
+A repository may belong to both a primary category and a cross-cutting list. Adding a cross-cutting list should be **additive**, not a replacement for the existing category.
+
+### Server-deployable
+
+Add a repository to **Server-deployable** when the repo itself can be deployed as a long-running service, backend, API, worker, dashboard, or self-hosted application.
+
+Strong inclusion signals:
+
+- self-hosted or deployment instructions in the README
+- Dockerfile, Docker Compose, container image, Kubernetes, Helm, systemd, or VPS deployment docs
+- backend/server/API/daemon/worker runtime
+- hosted dashboard, admin UI, gateway, proxy, monitor, storage, mail, file hosting, or similar service role
+- Cloudflare Workers, serverless functions, or edge deployment when the repo provides a service
+- explicit production, reverse proxy, database, auth, or persistence configuration
+
+Usually exclude:
+
+- pure libraries, SDKs, or code examples
+- pure CLI utilities without a persistent service
+- local-only desktop or browser-extension apps
+- awesome lists, prompt packs, templates, documentation-only repos, and skill collections
+- repos that merely have a Dockerfile for development but do not provide a deployable service
+
+Borderline cases should be recorded as **Revisit** or reviewed manually. Do not broaden this list until it becomes another junk drawer with a nicer name.
+
 ## Handling duplicates
 
 If two repositories solve the same problem:

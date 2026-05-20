@@ -30,6 +30,8 @@ When updating this repository:
 3. Favor practical heuristics over theoretical completeness.
 4. Avoid hardcoding private usernames, internal IDs, or personal list names.
 5. When adding examples, prefer public, generic examples unless the user explicitly wants personal examples included.
+6. When collection rules, category definitions, list semantics, scoring criteria, or automation behavior change, update all related documentation in the same change. At minimum, check `README.md`, `README.zh-CN.md`, `collection-policy.md`, `scoring-rubric.md`, and `automation-prompt.md` for consistency.
+7. Treat cross-cutting lists as additive dimensions. Adding a repo to a dimensional list such as `Server-deployable` should not replace its primary category membership.
 
 ## Content Design Principles
 

@@ -41,6 +41,13 @@ For each candidate, inspect available public signals:
 
 Prefer repositories that are practical, composable, well-documented, self-hostable or inspectable, and relevant to future AI/devtools/infra/data workflows.
 
+Category and list guidance:
+- Choose a broad primary category based on the main reason for saving.
+- A repository may also belong to cross-cutting lists.
+- Use `Server-deployable` only when the repo itself can run as a long-running service, backend, hosted API, worker, dashboard, or self-hosted application.
+- Good `Server-deployable` signals include self-hosting docs, Docker/Compose, Kubernetes/Helm, systemd/VPS deployment, backend/API/server/daemon runtime, Cloudflare Workers/serverless service paths, persistence/auth/reverse-proxy configuration.
+- Do not add `Server-deployable` merely because a library, pure CLI, template, awesome list, prompt pack, or documentation repo has a Dockerfile.
+
 Be cautious with hype-heavy demos, thin wrappers, abandoned projects without reference value, suspicious install instructions, missing licenses, and duplicates of stronger tools.
 
 Output compactly:

@@ -61,6 +61,18 @@ Does it add something not already covered by better-known tools?
 - 2: meaningfully different approach
 - 3: unique or best-in-class
 
+### Optional deployment dimension
+Use this only when deciding cross-cutting list membership, especially **Server-deployable**.
+
+Score deployment fit from 0 to 3:
+
+- 0: no service/deployment relevance, or only a library/example
+- 1: can technically run on a server, but no clear long-running service role
+- 2: clear deployable service/backend/API/worker/dashboard with docs or config
+- 3: strong self-hosting story: Docker/Compose/Kubernetes/systemd/VPS/serverless docs, persistence, auth, reverse proxy, or production guidance
+
+A repo should usually be added to **Server-deployable** only at deployment fit 2 or 3. A Dockerfile alone is not enough when the repo is fundamentally a library, CLI, template, or example.
+
 ## Interpreting totals
 
 | Total | Suggested action |
